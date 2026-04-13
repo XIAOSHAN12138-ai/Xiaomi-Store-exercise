@@ -1,0 +1,124 @@
+/* <!--顶部广告 start--> */
+
+.header{
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    position: relative;
+    
+}
+.header img{
+    height: 120px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+
+}
+/* <!--顶部广告 end--> */
+
+/* 黑色导航 start */
+
+.black-nav{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    background-color: #333;
+    font-size: 12px;
+}
+.black-nav .wrap{
+    width: 1226px;
+    margin: 0 auto;
+}
+.black-nav  .wrap .black-nav-left{
+    float: left;
+
+}
+.black-nav  .wrap .black-nav-right{
+    float: right;
+}
+.black-nav  .wrap  li{
+    float: left;
+    position: relative;
+
+}
+.black-nav a{
+    color: #b0b0b0;
+}
+.black-nav  .wrap  li span{
+    color: #424242;
+    margin: 0 3.6px;
+
+}
+.download{
+    width: 124px;
+    height: 0px;
+    background-color: #fff;
+    box-shadow: 0 1px 5px #aaa;
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    margin-left:-62px;
+    overflow: hidden;
+}
+.download img{
+    width: 90px;
+    margin: 18px auto;
+}
+.download p{
+    color: #333;
+    font-size: 14px;
+    line-height: 12px;
+}
+.black-nav-left li:hover>.download{
+    height: 148px;
+}
+.stri{
+    width: 0;
+    height: 0;
+    border-bottom: 8px solid #fff;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    position:absolute;
+    bottom: 0;
+    left: 50%;
+    margin-left: -8px;
+    display: none;
+}
+.black-nav-left>li:hover>.stri{
+    display: block;
+}
+.cart{
+    width: 120px;
+    height: 40px;
+    background-color:  #424242;
+    margin: 0 25px ;
+}
+.black-nav-right .cart:hover{
+    background-color: white;
+    
+}
+.black-nav-right .cart:hover>a{
+    color: orange;
+    
+}
+.black-nav-right .cart i{
+    font-style: normal;
+    margin-right: 8px;
+}
+.cart-list{
+    width: 316px;
+    height: 0px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    position:absolute;
+    right: 0;
+    top: 40px;
+    color: #424242;
+    overflow: hidden;
+    line-height: 100px;
+}
+.black-nav-right .cart:hover>.cart-list{
+    height: 100px;
+}
+/* 黑色导航 end */

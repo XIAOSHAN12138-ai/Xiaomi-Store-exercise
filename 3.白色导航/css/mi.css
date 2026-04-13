@@ -1,0 +1,249 @@
+/* <!--顶部广告 start--> */
+
+.header{
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    position: relative;
+    
+}
+.header img{
+    height: 120px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    
+
+}
+/* <!--顶部广告 end--> */
+
+/* 黑色导航 start */
+
+.black-nav{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    background-color: #333;
+    font-size: 12px;
+}
+.wrap{
+    width: 1226px;
+    margin: 0 auto;
+}
+.black-nav  .wrap .black-nav-left{
+    float: left;
+
+}
+.black-nav  .wrap .black-nav-right{
+    float: right;
+}
+.black-nav  .wrap  li{
+    float: left;
+    position: relative;
+
+}
+.black-nav a{
+    color: #b0b0b0;
+}
+.black-nav  .wrap  li span{
+    color: #424242;
+    margin: 0 3.6px;
+
+}
+.download{
+    width: 124px;
+    height: 0px;
+    background-color: #fff;
+    box-shadow: 0 1px 5px #aaa;
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    margin-left:-62px;
+    overflow: hidden;
+}
+.download img{
+    width: 90px;
+    margin: 18px auto;
+}
+.download p{
+    color: #333;
+    font-size: 14px;
+    line-height: 12px;
+}
+.black-nav-left li:hover>.download{
+    height: 148px;
+}
+.stri{
+    width: 0;
+    height: 0;
+    border-bottom: 8px solid #fff;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    position:absolute;
+    bottom: 0;
+    left: 50%;
+    margin-left: -8px;
+    display: none;
+}
+.black-nav-left>li:hover>.stri{
+    display: block;
+}
+.cart{
+    width: 120px;
+    height: 40px;
+    background-color:  #424242;
+    margin: 0 25px ;
+}
+.black-nav-right .cart:hover{
+    background-color: white;
+    
+}
+.black-nav-right .cart:hover>a{
+    color: orange;
+    
+}
+.black-nav-right .cart i{
+    font-style: normal;
+    margin-right: 8px;
+}
+.cart-list{
+    width: 316px;
+    height: 0px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    position:absolute;
+    right: 0;
+    top: 40px;
+    color: #424242;
+    overflow: hidden;
+    line-height: 100px;
+}
+.black-nav-right .cart:hover>.cart-list{
+    height: 100px;
+}
+/* 黑色导航 end */
+
+/* 白色导航 start */
+
+.white-nav{
+
+    width: 100%;
+    height: 100px;
+    background-color: white;
+     position: relative;
+}
+.logo{
+    width: 48px;
+    height: 48px;
+    background-color: orange;
+    float: left;
+    margin-top: 22.5px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 15px;
+}
+.logo>img{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    position: absolute;
+    transition: all 0.2s;
+}
+.mi-home{
+    left: -48px;
+}
+.mi-logo{
+    left: 0;
+}
+.logo:hover>.mi-home{
+    left: 0;
+
+}
+.logo:hover>.mi-logo{
+    left: -48px;
+
+}
+.nav-bar{
+    width: 875px;
+    height: 100px;
+    line-height: 100px;
+    float: left;
+}
+.search{
+    width: 296px;
+    height: 100px;
+    float: right;
+}
+.nav-bar li{
+    float: left;
+   
+}
+.nav-bar ul:first-child{
+    height: 100px;
+}
+#gif{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    object-fit: contain;
+}
+.nav-bar a{
+    color: #333;
+    padding: 0 10px;
+}
+.nav-bar li a:hover{
+    color: #ff6700;
+}
+.search input{
+    width: 244px;
+    height: 50px;
+    float: left;
+    margin-top: 25px;
+    padding: 0 10px;
+    border: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    border-right: 0;
+    outline: none;
+}
+.search button{
+    width: 52px;
+    height: 50px;
+    float: right;
+    margin-top: 25px;
+}
+.search button:hover{
+    background-color: orange;
+    color:white;
+}
+.nav-bar-list{
+    width:100%;
+    height: 229px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    box-shadow:  0 3px 4px  rgba(0,0,0,0.1);    
+    position: absolute;
+    left: 0;
+    top: 100px; 
+    display: none;
+}
+.nav-bar-list li{
+    padding: 0 10px;
+    line-height: normal;    
+    border-right: 1px solid #eee;
+}
+.nav-bar-list .name{
+    font-size: 12px;
+    color: #333;
+}
+.nav-bar-list .price{
+    color: #ff6700;
+}
+.nav-bar-list img{
+    width: 120px;
+    height: 120px;
+    margin: 10px auto;
+}
+.nav-bar li:hover>.nav-bar-list{
+    display: block;
+}
+/* 白色导航 end */
